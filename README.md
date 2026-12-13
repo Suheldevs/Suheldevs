@@ -86,20 +86,6 @@ const suhel = {
 
 <br/>
 
-## 🧩 How I typically build
-
-```mermaid
-flowchart LR
-    A["React Native + Expo"] --> D
-    B["React / Next.js"] --> D
-    D["Node.js + Express - REST API, JWT, ABAC"]
-    D --> E[("MongoDB / PostgreSQL")]
-    D --> F[("Redis cache")]
-    D --> G["LLM + Semantic Search - Qdrant"]
-    D --> H["Razorpay, Zoho CRM, Socket.io"]
-    V["Self-managed VPS"] -.-> D
-```
-
 <br/>
 
 ## ✨ Featured work
