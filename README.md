@@ -56,12 +56,14 @@ const suhel = {
       <img src="https://img.shields.io/badge/Semantic%20Search-6E40C9?style=flat-square" alt="Semantic Search" />
       <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" alt="Qdrant" />
       <img src="https://img.shields.io/badge/Prompt%20Design-6E40C9?style=flat-square" alt="Prompt Design" />
+      <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API" />
+      <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
     </td>
   </tr>
   <tr>
     <td><b>⚛️ Frontend</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=js,react,nextjs,redux,tailwind" alt="Frontend" /><br/>
+      <img src="https://skillicons.dev/icons?i=js,react,nextjs,redux,tailwind,threejs" alt="Frontend" /><br/>
       <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
       <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
       <img src="https://img.shields.io/badge/RTK%20Query-764ABC?style=flat-square&logo=redux&logoColor=white" alt="RTK Query" />
@@ -98,14 +100,14 @@ const suhel = {
 
 ```mermaid
 flowchart LR
-    A["📱 React Native + Expo"] --> D
-    B["⚛️ React / Next.js"] --> D
-    D["🟢 Node.js + Express<br/>REST API · JWT · ABAC"]
-    D --> E[("🍃 MongoDB<br/>🐘 PostgreSQL")]
-    D --> F[("⚡ Redis cache")]
-    D --> G["🧠 LLM + Semantic Search<br/>(Qdrant)"]
-    D --> H["🔌 Razorpay · Zoho CRM<br/>Socket.io"]
-    V["🖥️ Self-managed VPS"] -. hosts .-> D
+    A["React Native + Expo"] --> D
+    B["React / Next.js"] --> D
+    D["Node.js + Express - REST API, JWT, ABAC"]
+    D --> E[("MongoDB / PostgreSQL")]
+    D --> F[("Redis cache")]
+    D --> G["LLM + Semantic Search - Qdrant"]
+    D --> H["Razorpay, Zoho CRM, Socket.io"]
+    V["Self-managed VPS"] -.-> D
 ```
 
 <br/>
@@ -145,6 +147,41 @@ flowchart LR
       Test catalogue, slot booking, online payments and secure patient report delivery, with a role-based admin panel for tests, pricing and appointments.<br/><br/>
       <code>React</code> <code>Node.js</code> <code>Payments</code> <code>Role-based admin</code><br/><br/>
       <a href="https://www.shanyascans.com/">🔗 Visit</a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## 🧠 AI & experiments
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔎 Semantic search in production</h3>
+      <b>GreenBidz</b> · 🟢 Live<br/><br/>
+      Integrated the platform's LLM-backed semantic search into buyer discovery and listing flows, so buyers find listings by meaning, not just keywords.<br/><br/>
+      <code>LLM APIs</code> <code>Semantic Search</code> <code>Prompt Design</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✉️ Job Application Email Automator</h3>
+      <b>Side project</b> · AI-assisted<br/><br/>
+      Generates and sends job application emails using the Gemini API, with Fresher, Experienced and Direct-outreach styles and an editable preview before sending.<br/><br/>
+      <code>Gemini API</code> <code>Node.js</code> <code>Nodemailer</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🦙 Local LLM lab</h3>
+      <b>Ongoing experiments</b><br/><br/>
+      Running and testing open models locally with Ollama alongside day-to-day development, to understand how models behave outside hosted APIs.<br/><br/>
+      <code>Ollama</code> <code>Local LLMs</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>☀️ SunPlan - Solar Rooftop Visualiser</h3>
+      <b>Side project</b> · 3D<br/><br/>
+      A single-file 3D solar rooftop visualiser built with three.js, running entirely in the browser with no backend.<br/><br/>
+      <code>three.js</code> <code>JavaScript</code>
     </td>
   </tr>
 </table>
