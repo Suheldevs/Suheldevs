@@ -19,14 +19,9 @@
 
 ## 📊 At a glance
 
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><h2>2+</h2><sub>years shipping<br/>production apps</sub></td>
-    <td align="center" width="25%"><h2>4</h2><sub>live platforms<br/>(web &amp; mobile)</sub></td>
-    <td align="center" width="25%"><h2>4</h2><sub>tenant marketplaces<br/>on one codebase</sub></td>
-    <td align="center" width="25%"><h2>3</h2><sub>drag-and-drop builders<br/>shipped</sub></td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/glance.svg" alt="2+ years shipping production apps, 4 live platforms, 4 tenant marketplaces on one codebase, 3 drag-and-drop builders" width="100%" />
+</div>
 
 <br/>
 
@@ -103,14 +98,14 @@ const suhel = {
 
 ```mermaid
 flowchart LR
-    A["React Native + Expo"] --> D
-    B["React / Next.js"] --> D
-    D["Node.js + Express - REST API, JWT, ABAC"]
-    D --> E[("MongoDB / PostgreSQL")]
-    D --> F[("Redis cache")]
-    D --> G["LLM + Semantic Search - Qdrant"]
-    D --> H["Razorpay, Zoho CRM, Socket.io"]
-    V["Self-managed VPS"] -.-> D
+    A["📱 React Native + Expo"] --> D
+    B["⚛️ React / Next.js"] --> D
+    D["🟢 Node.js + Express<br/>REST API · JWT · ABAC"]
+    D --> E[("🍃 MongoDB<br/>🐘 PostgreSQL")]
+    D --> F[("⚡ Redis cache")]
+    D --> G["🧠 LLM + Semantic Search<br/>(Qdrant)"]
+    D --> H["🔌 Razorpay · Zoho CRM<br/>Socket.io"]
+    V["🖥️ Self-managed VPS"] -. hosts .-> D
 ```
 
 <br/>
