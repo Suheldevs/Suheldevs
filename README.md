@@ -6,7 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1200&color=FF8C00&center=true&vCenter=true&width=760&height=50&lines=Shipping+production+MERN+%26+React+Native+apps;Multi-tenant+platforms+%C2%B7+CRMs+%C2%B7+automation;LLM-backed+semantic+search+%26+AI+features;Open+to+relocation+%26+remote+roles" alt="Typing animation" />
 </a>
 
-<br/><br/>
 
 <a href="https://mohdsuhel.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-FF8C00?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/mohd-suhel-4b2072257"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
@@ -15,15 +14,6 @@
 
 </div>
 
-<br/>
-
-## 📊 At a glance
-
-<div align="center">
-  <img src="./assets/glance.svg" alt="2+ years shipping production apps, 4 live platforms, 4 tenant marketplaces on one codebase, 3 drag-and-drop builders" width="100%" />
-</div>
-
-<br/>
 
 ## 👨‍💻 About me
 
@@ -147,41 +137,6 @@ flowchart LR
       Test catalogue, slot booking, online payments and secure patient report delivery, with a role-based admin panel for tests, pricing and appointments.<br/><br/>
       <code>React</code> <code>Node.js</code> <code>Payments</code> <code>Role-based admin</code><br/><br/>
       <a href="https://www.shanyascans.com/">🔗 Visit</a>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-## 🧠 AI & experiments
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔎 Semantic search in production</h3>
-      <b>GreenBidz</b> · 🟢 Live<br/><br/>
-      Integrated the platform's LLM-backed semantic search into buyer discovery and listing flows, so buyers find listings by meaning, not just keywords.<br/><br/>
-      <code>LLM APIs</code> <code>Semantic Search</code> <code>Prompt Design</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>✉️ Job Application Email Automator</h3>
-      <b>Side project</b> · AI-assisted<br/><br/>
-      Generates and sends job application emails using the Gemini API, with Fresher, Experienced and Direct-outreach styles and an editable preview before sending.<br/><br/>
-      <code>Gemini API</code> <code>Node.js</code> <code>Nodemailer</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🦙 Local LLM lab</h3>
-      <b>Ongoing experiments</b><br/><br/>
-      Running and testing open models locally with Ollama alongside day-to-day development, to understand how models behave outside hosted APIs.<br/><br/>
-      <code>Ollama</code> <code>Local LLMs</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>☀️ SunPlan - Solar Rooftop Visualiser</h3>
-      <b>Side project</b> · 3D<br/><br/>
-      A single-file 3D solar rooftop visualiser built with three.js, running entirely in the browser with no backend.<br/><br/>
-      <code>three.js</code> <code>JavaScript</code>
     </td>
   </tr>
 </table>
